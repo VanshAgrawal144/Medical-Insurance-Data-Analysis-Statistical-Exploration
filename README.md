@@ -103,8 +103,6 @@ The project includes:
 
 ## Key Insights
 
-This section will be updated with actual findings from the analysis.
-
 Areas investigated include:
 
 - Relationship between smoking status and insurance charges.
@@ -112,51 +110,6 @@ Areas investigated include:
 - Relationship between BMI and insurance charges.
 - Differences in insurance costs across demographic categories.
 
-## Project Structure
 
-```text
-medical-insurance-data-analysis/
-│
-├── data/
-│   └── insurance.csv
-│
-├── notebooks/
-│   └── insurance_analysis.ipynb
-│
-├── images/
-│   ├── age_distribution.png
-│   ├── bmi_distribution.png
-│   ├── charges_distribution.png
-│   └── correlation_heatmap.png
-│
-├── README.md
-└── requirements.txt
-```
-
-## Installation & Usage
-
-Clone the repository:
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the notebook using Jupyter or VS Code.
-
-## Future Improvements
-
-- Perform deeper statistical analysis.
-- Explore feature interactions.
-- Investigate additional statistical relationships.
-- Develop predictive machine learning models.
-- Evaluate model performance using appropriate metrics.
-
-## Author
 
 Python Data Analysis Project.
